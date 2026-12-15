@@ -6,7 +6,7 @@ category: "beauty-wellness"
 date: "2026-11-30"
 coverImage: "/images/news/gut-health-foods.jpg"
 featured: false
-imageCredit: "File photo: yogurt with fruit. Photo: Schwäbin / Wikimedia Commons (CC BY-SA 3.0 de)"
+imageCredit: "Photo: Pexels"
 ---
 
 Your digestive system is home to trillions of bacteria and other microbes collectively known as the gut microbiome. Researchers are learning that this community influences digestion, immunity and possibly even mood. While the science is still evolving, nutrition experts agree on one thing: a varied, plant-rich diet tends to support a healthier microbiome.
