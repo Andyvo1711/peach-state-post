@@ -6,7 +6,7 @@ category: "beauty-wellness"
 date: "2026-12-07"
 coverImage: "/images/news/winter-immune-foods.jpg"
 featured: false
-imageCredit: "File photo: homemade chicken soup. Photo: BrokenSphere / Wikimedia Commons (CC BY-SA 3.0)"
+imageCredit: "Photo: Pexels"
 ---
 
 Flu activity has been climbing across Georgia, and health officials continue to urge residents to get vaccinated. Nutrition can play a supporting role too. No food can prevent illness on its own, but a well-balanced diet gives the immune system the raw materials it needs. Here are the nutrients and foods dietitians highlight in winter.
