@@ -6,7 +6,7 @@ category: "beauty-wellness"
 date: "2026-11-16"
 coverImage: "/images/news/foods-for-glowing-skin.jpg"
 featured: false
-imageCredit: "File photo: fresh oranges. Photo: Ivar Leidus / Wikimedia Commons (CC BY-SA 4.0)"
+imageCredit: "Photo: Pexels"
 ---
 
 Cold, dry winter air can leave skin feeling tight and dull. While moisturizer and sunscreen remain essential, dermatologists and dietitians agree that what you eat also plays a role in how skin looks and functions. Here are foods that supply key nutrients for healthy skin.
