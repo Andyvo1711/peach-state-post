@@ -4,7 +4,7 @@ slug: "go-nails-e-gift-card-gives-nail-salons-a-modern-route-to-customer-loyalty
 excerpt: "Digital gifting offers nail salons more than a new payment choice, helping them encourage repeat visits, collect cash earlier and welcome new customers."
 category: "finance-economy"
 date: "2026-11-23"
-coverImage: "/images/go-nails-e-gift-card-b2b.jpg"
+coverImage: "/images/go-nails-e-gift-card-b2b-16x9.jpg"
 featured: false
 imageCredit: ""
 ---

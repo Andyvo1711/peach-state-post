@@ -4,7 +4,7 @@ slug: "skip-the-gift-guesswork-with-a-go-nails-e-gift-card"
 excerpt: "No need to guess sizes or styles when the present is a little time for beauty and self-care."
 category: "finance-economy"
 date: "2026-12-17"
-coverImage: "/images/go-nails-e-gift-card-b2c.jpg"
+coverImage: "/images/go-nails-e-gift-card-b2c-16x9.jpg"
 featured: false
 imageCredit: ""
 ---
